@@ -25,10 +25,6 @@ header{
     gap: 10px;
     grid-template-columns: repeat;
     grid-template-rows: auto 1fr auto;
-    grid-template-areas:
-        "header header"
-        "aside main"
-        "footer footer";
 }
 
 footer{
@@ -37,9 +33,10 @@ footer{
 nav ul {
   list-style: none;
   background-color: #333;
-  text-align: center; /* Centraliza os itens inline-block */
+  text-align: center;
  }
 
  img{
     width: 100%;
+
  }
